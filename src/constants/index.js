@@ -22,70 +22,70 @@ const words = [
   { text: "Concepts", imgPath: "/images/concepts.svg" },
   { text: "Designs", imgPath: "/images/designs.svg" },
   { text: "Code", imgPath: "/images/code.svg" },
-  { text: "Ideas", imgPath: "/images/ideas.svg" },
-  { text: "Concepts", imgPath: "/images/concepts.svg" },
+  { text: "Solutions", imgPath: "/images/ideas.svg" },
+  { text: "Experiences", imgPath: "/images/concepts.svg" },
   { text: "Designs", imgPath: "/images/designs.svg" },
   { text: "Code", imgPath: "/images/code.svg" },
 ];
 
 const counterItems = [
-  { value: 15, suffix: "+", label: "Years of Experience" },
-  { value: 200, suffix: "+", label: "Satisfied Clients" },
-  { value: 108, suffix: "+", label: "Completed Projects" },
-  { value: 90, suffix: "%", label: "Client Retention Rate" },
+  { value: 5, suffix: "+", label: "Years of Experience" },
+  { value: 3, suffix: "+", label: "Satisfied Clients" },
+  { value: 10, suffix: "+", label: "Completed Projects" },
+  { value: 95, suffix: "%", label: "Client Satisfaction Rate" },
 ];
 
 const logoIconsList = [
-  {
-    imgPath: "/images/logos/company-logo-1.png",
-  },
-  {
-    imgPath: "/images/logos/company-logo-2.png",
-  },
-  {
-    imgPath: "/images/logos/company-logo-3.png",
-  },
-  {
-    imgPath: "/images/logos/company-logo-4.png",
-  },
-  {
-    imgPath: "/images/logos/company-logo-5.png",
-  },
-  {
-    imgPath: "/images/logos/company-logo-6.png",
-  },
-  {
-    imgPath: "/images/logos/company-logo-7.png",
-  },
-  {
-    imgPath: "/images/logos/company-logo-8.png",
-  },
-  {
-    imgPath: "/images/logos/company-logo-9.png",
-  },
-  {
-    imgPath: "/images/logos/company-logo-10.png",
-  },
-  {
-    imgPath: "/images/logos/company-logo-11.png",
-  },
+  // {
+  //   imgPath: "/images/logos/company-logo-1.png",
+  // },
+  // {
+  //   imgPath: "/images/logos/company-logo-2.png",
+  // },
+  // {
+  //   imgPath: "/images/logos/company-logo-3.png",
+  // },
+  // {
+  //   imgPath: "/images/logos/company-logo-4.png",
+  // },
+  // {
+  //   imgPath: "/images/logos/company-logo-5.png",
+  // },
+  // {
+  //   imgPath: "/images/logos/company-logo-6.png",
+  // },
+  // {
+  //   imgPath: "/images/logos/company-logo-7.png",
+  // },
+  // {
+  //   imgPath: "/images/logos/company-logo-8.png",
+  // },
+  // {
+  //   imgPath: "/images/logos/company-logo-9.png",
+  // },
+  // {
+  //   imgPath: "/images/logos/company-logo-10.png",
+  // },
+  // {
+  //   imgPath: "/images/logos/company-logo-11.png",
+  // },
 ];
 
 const abilities = [
   {
     imgPath: "/images/seo.png",
-    title: "Quality Focus",
-    desc: "Delivering high-quality results while maintaining attention to every detail.",
+    title: "Quality-Centric Development",
+    desc: "Delivering scalable and high-quality solutions with clean architecture and best coding practices.",
   },
   {
     imgPath: "/images/chat.png",
-    title: "Reliable Communication",
-    desc: "Keeping you updated at every step to ensure transparency and clarity.",
+    title: "Clear & Reliable Communication",
+    desc: "Maintaining complete transparency through consistent updates and collaborative development.",
   },
   {
     imgPath: "/images/time.png",
     title: "On-Time Delivery",
-    desc: "Making sure projects are completed on schedule, with quality & attention to detail.",
+    desc: "Meeting deadlines with a balance of speed, precision, and attention to detail.",
   },
 ];
 
@@ -147,39 +147,49 @@ const techStackIcons = [
 
 const expCards = [
   {
-    review: "Adrian brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.",
+    review:
+      "Saurav consistently demonstrates exceptional problem-solving ability and a deep understanding of scalable architecture. His technical expertise significantly enhanced our system performance.",
     imgPath: "/images/exp1.png",
     logoPath: "/images/logo1.png",
-    title: "Frontend Developer",
-    date: "January 2023 - Present",
+    title: "Full Stack Software Developer",
+    date: "2021 – Present",
     responsibilities: [
-      "Developed and maintained user-facing features for the Hostinger website.",
-      "Collaborated closely with UI/UX designers to ensure seamless user experiences.",
-      "Optimized web applications for maximum speed and scalability.",
+      "Designed and built scalable backend services using Node.js, Express, REST APIs, and microservices.",
+      "Developed high-performance web applications using React, React Hooks, and Tailwind CSS.",
+      "Implemented RBAC, Google OAuth, Redis caching, cron jobs, socket communication, and backend automation.",
+      "Integrated MongoDB and PostgreSQL with optimized indexes and query performance.",
+      "Enhanced DevOps workflow using Docker, Git, Postman, and CI-driven testing environments.",
     ],
   },
   {
-    review: "Adrian’s contributions to Docker's web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
+    review:
+      "Saurav transformed our internal workflows with powerful automation solutions. His ability to simplify complex systems saved us significant operational time.",
     imgPath: "/images/exp2.png",
     logoPath: "/images/logo2.png",
-    title: "Full Stack Developer",
-    date: "June 2020 - December 2023",
+    title: "Backend & Automation Engineer",
+    date: "2021 – Present ",
     responsibilities: [
-      "Led the development of Docker's web applications, focusing on scalability.",
-      "Worked with backend engineers to integrate APIs seamlessly with the frontend.",
-      "Contributed to open-source projects that were used with the Docker ecosystem.",
+      "Built an invoice automation engine using EJS templates, Nodemailer, and scheduled cron jobs.",
+      "Developed secure backend APIs with JWT authentication and structured access control.",
+      "Integrated N8N and GHL for advanced workflow automation and lead processing pipelines.",
+      "Implemented caching, logging, and monitoring for improved system reliability.",
+      "Worked on microservice connections for scalable product management systems.",
     ],
   },
   {
-    review: "Adrian’s work on Appwrite’s mobile app brought a high level of quality and efficiency. He delivered solutions that enhanced our mobile experience & meet our product goals.",
+    review:
+      "Saurav delivers solutions with a high level of precision and creativity. His end-to-end ownership of development makes him an invaluable developer.",
     imgPath: "/images/exp3.png",
     logoPath: "/images/logo3.png",
-    title: "React Native Developer",
-    date: "March 2019 - May 2020",
+    title: "Frontend → Backend → Full Stack Developer (Freelance)",
+    date: "2021 – Present",
     responsibilities: [
-      "Built cross-platform mobile apps using React Native, integrating with Appwrite's backend services.",
-      "Improved app performance and user experience through code optimization and testing.",
-      "Coordinated with the product team to implement features based on feedback.",
+      "Started as a frontend developer building responsive UI/UX with HTML, CSS, JavaScript, and React.",
+      "Expanded into backend development using Node.js, Express, databases, and API integrations.",
+      "Evolved into a full-stack freelance developer delivering complete end-to-end web solutions.",
+      "Created custom web applications for clients across travel, finance, SaaS, and service industries.",
+      "Built dashboards, reporting tools, role-based systems, and automation-driven applications.",
+      "Integrated third-party APIs including authentication, payment gateways, and weather APIs.",
     ],
   },
 ];
@@ -201,57 +211,33 @@ const expLogos = [
 
 const testimonials = [
   {
-    name: "Esther Howard",
-    mentions: "@estherhoward",
+    name: "Samuel Carter",
+    mentions: "@samuelcarter",
     review:
-      "I can’t say enough good things about Adrian. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.",
-    imgPath: "/images/client1.png",
-  },
-  {
-    name: "Wade Warren",
-    mentions: "@wadewarren",
-    review:
-      "Working with Adrian was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.",
-    imgPath: "/images/client3.png",
-  },
-  {
-    name: "Guy Hawkins",
-    mentions: "@guyhawkins",
-    review:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    imgPath: "/images/client2.png",
-  },
-  {
-    name: "Marvin McKinney",
-    mentions: "@marvinmckinney",
-    review:
-      "Adrian was a pleasure to work with. He turned our outdated website into a fresh, intuitive platform that’s both modern and easy to navigate. Fantastic work overall.",
+      "Saurav is an exceptional full stack developer who transforms ideas into functional, scalable products. His ability to manage both frontend and backend with equal expertise is impressive.",
     imgPath: "/images/client5.png",
   },
   {
-    name: "Floyd Miles",
-    mentions: "@floydmiles",
+    name: "Esther Howard",
+    mentions: "@estherhoward",
     review:
-      "Adrian’s expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional!",
-    imgPath: "/images/client4.png",
+      "Saurav took our complex requirements and delivered a seamless, highly optimized web application. His problem-solving mindset and dedication stand out.",
+    imgPath: "/images/client1.png",
   },
-  {
-    name: "Albert Flores",
-    mentions: "@albertflores",
+    {
+    name: "Wade Warren",
+    mentions: "@wadewarren",
     review:
-      "Adrian was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend and backend dev are top-notch.",
-    imgPath: "/images/client6.png",
-  },
+      "We saw an immediate improvement in our platform after Saurav's contributions. His understanding of modern development practices is outstanding.",
+    imgPath: "/images/client3.png",
+  }
 ];
+
 
 const socialImgs = [
   {
     name: "insta",
     imgPath: "/images/insta.png",
-  },
-  {
-    name: "fb",
-    imgPath: "/images/fb.png",
   },
   {
     name: "x",
